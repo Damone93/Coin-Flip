@@ -28,8 +28,8 @@ while True:
     # Check if guess was correct or not
     if user_guess == result:
         attempts += 1
-        print(f"You win. You took {attempts} attempts")
+        print(f"Correct. You took {attempts} attempts")
         attempts = 0
     else:
         attempts += 1
-        print(f"You lose. This is attempt {attempts}")
+        print(f"Incorrect. This is attempt {attempts}\nTry again")
