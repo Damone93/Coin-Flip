@@ -26,10 +26,9 @@ while True:
     print(f"The coin landed on {result}")
 
     # Check if guess was correct or not
+    attempts += 1
     if user_guess == result:
-        attempts += 1
         print(f"Correct. You took {attempts} attempts")
         attempts = 0
     else:
-        attempts += 1
         print(f"Incorrect. This is attempt {attempts}\nTry again")
